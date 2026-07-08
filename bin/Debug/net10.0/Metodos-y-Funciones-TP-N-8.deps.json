@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Metodos-y-Funciones-TP-N-8/1.0.0": {
+        "runtime": {
+          "Metodos-y-Funciones-TP-N-8.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Metodos-y-Funciones-TP-N-8/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
